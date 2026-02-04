@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\ASU RACING TEAM\ASU RACING TEAM 26'\PCBs\Altium-20251217T222252Z-1-001\Altium\ASURT_Pre-Charge_PCB.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=asurt_pre-charge_pcb-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=asurt_pre-charge_pcb-slotholes.txt|DrillLayers=gtl,gbl

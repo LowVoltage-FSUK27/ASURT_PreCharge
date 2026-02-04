@@ -1,0 +1,22 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: ASURT_Pre-Charge_PCB.PcbDoc   12/18/2025  12:35:57 AM
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : ASURT_Pre-Charge_PCB-RoundHoles.TXT
+ASCII SlotHoles File : ASURT_Pre-Charge_PCB-SlotHoles.TXT
+EIA File   : ASURT_Pre-Charge_PCB.DRL
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      28mil (0.711mm)                                           Round             11        PTH        7.17inch (182.21mm)
+T2      34mil (0.851mm)                                           Round             4         PTH        0.50inch (12.70mm)
+T3      35mil (0.899mm)                                           Round             22        PTH        4.15inch (105.30mm)
+T4      39mil (1.001mm)                                           Round             4         PTH        0.50inch (12.70mm)
+T5      55mil (1.4mm)                                             Round             22        PTH        5.84inch (148.21mm)
+T6      79mil (1.999mm)                                           Slot              6         PTH        5.93inch (150.71mm)
+T7      134mil (3.401mm)                                          Round             4         NPTH       10.85inch (275.64mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              73
+
+Total Processing Time (hh:mm:ss) : 00:00:00
