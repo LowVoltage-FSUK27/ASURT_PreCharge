@@ -1,0 +1,185 @@
+Removed Pin From Net: NetName=V_iso+ Pin=C1-1
+Removed Pin From Net: NetName=DC_Link- Pin=C1-2
+Removed Pin From Net: NetName=+12V Pin=C2-1
+Removed Pin From Net: NetName=GND Pin=C2-2
+Removed Pin From Net: NetName=GND Pin=C5-1
+Removed Pin From Net: NetName=+5V Pin=C5-2
+Removed Pin From Net: NetName=PRE Pin=D2-A
+Removed Pin From Net: NetName=DIS Pin=D4-A
+Removed Pin From Net: NetName=DC_Link+ Pin=J1-1
+Removed Pin From Net: NetName=DC_Link+ Pin=J1-1
+Removed Pin From Net: NetName=TS_Accumalator Pin=J1-3
+Removed Pin From Net: NetName=TS_Accumalator Pin=J1-3
+Removed Pin From Net: NetName=GND Pin=J2-4
+Removed Pin From Net: NetName=+12V Pin=PS1-1
+Removed Pin From Net: NetName=GND Pin=PS1-2
+Removed Pin From Net: NetName=DC_Link- Pin=PS1-4
+Removed Pin From Net: NetName=V_iso+ Pin=PS1-6
+Removed Pin From Net: NetName=GND Pin=Q1-3
+Removed Pin From Net: NetName=TSMS Pin=R12-1
+Removed Pin From Net: NetName=GND Pin=R13-2
+Removed Pin From Net: NetName=+5V Pin=R29-2
+Removed Pin From Net: NetName=Barrier_out Pin=U2-2
+Removed Pin From Net: NetName=GND Pin=U2-5
+Removed Pin From Net: NetName=Barrier_out Pin=U2-6
+Removed Pin From Net: NetName=GND Pin=U2-7
+Removed Pin From Net: NetName=PRE_en Pin=U2-13
+Removed Pin From Net: NetName=+5V Pin=U2-14
+Removed Member From Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=C5
+Removed Member From Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=PS1
+Removed Member From Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=R29
+Removed Member From Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=U2
+Change Footprint: Cannot match pads with new footprint in component :J1 Footprint:CONN_874270000-SD_02_MOL
+Change Component Comment : Designator=R12 Old Comment=47 New Comment=15k
+Change Component Comment : Designator=J1 Old Comment=HV_Connector New Comment=874270202
+Change Comment: Unknown Component : Q1
+Change Component Designator: OldDesignator=J2 NewDesignator=J3
+Change Managed Component Library Link: Component "Q1" not found
+Change component parameters: Designator = "J1" ("J1"); Footprint = "HV Connector"; UniqueID = "\OTDRLFLJ" ("\OTDRLFLJ")
+Change component parameters (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Molex'}"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "874270202"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Component "Q1" not found
+Add component: Footprint Not Found CAP_0805
+Add component: Footprint Not Found CAP_0805
+Add component: Footprint Not Found CAP_0805
+Add component: Footprint Not Found CAP_0805
+Added Component: Designator=D6(SOD-123F)
+Add component (AddParameter): Name = "Datasheet"; Value = "https://diotec.com/de/produktliste/Z.html"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Description_"; Value = "Zener Diode, TVS-unidirectional Diode"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ki_keywords"; Value = "Zener TVS unidirectional Diode"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Reference"; Value = "D"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 1"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 2"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 3"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 4"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 5"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 6"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 7"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier 8"; Value = "Mouser"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 1"; Value = "637-BZT52B2V7"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 2"; Value = "637-BZT52B15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 3"; Value = "637-BZT52B3V0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 4"; Value = "637-BZT52B3V0-AQ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 5"; Value = "637-BZT52C2V0-AQ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 6"; Value = "637-BZT52C2V0"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 7"; Value = "637-MM1Z4702"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number 8"; Value = "637-MM1Z4702-AQ"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "Z-Diode"; VariantName = "[No Variations]"
+Added Component: Designator=J2(CONN_874270000-SD_02_MOL)
+Add component (AddParameter): Name = "Availability"; Value = "Unavailable"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "{'manufacturer': u'Molex'}"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "874270202"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Price"; Value = "None"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT95P280X145-5N)
+Add component (AddParameter): Name = "MANUFACTURER"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "SN74AHC1G00DBVRE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-5 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/SN74AHC1G00DBVRE4/Texas+Instruments/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT95P280X145-5N)
+Add component (AddParameter): Name = "MANUFACTURER"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MPN"; Value = "SN74AHC1G00DBVRE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-5 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SOURCE_URL"; Value = "https://www.snapeda.com/parts/SN74AHC1G00DBVRE4/Texas+Instruments/view-part/"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT95P280X145-5N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SN74AHC1G04DBVRE4/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SN74AHC1G04DBVRE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-5 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SN74AHC1G04DBVRE4/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Component: Designator=U?(SOT95P280X145-5N)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "SN74AHC1G08DBVRE4"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOT-23-5 Texas Instruments"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SN74AHC1G08DBVRE4/Texas+Instruments/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=DC_Link- Pin=C1-1
+Added Pin To Net: NetName=V_iso+ Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=+12V Pin=C2-2
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-1
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Add Pin To Net: Unknown Pin: Pin C?-2
+Added Pin To Net: NetName=PRE Pin=D2-K
+Added Pin To Net: NetName=DIS Pin=D3-K
+Added Pin To Net: NetName=GND Pin=D6-2
+Added Pin To Net: NetName=TS_Accumalator Pin=J1-1
+Added Pin To Net: NetName=TS_Accumalator Pin=J1-1
+Added Pin To Net: NetName=DC_Link+ Pin=J2-1
+Added Pin To Net: NetName=DC_Link- Pin=J2-2
+Add Pin To Net: Unknown Pin: Pin Q1-1
+Add Pin To Net: Unknown Pin: Pin Q1-2
+Add Pin To Net: Unknown Pin: Pin Q1-5
+Add Pin To Net: Unknown Pin: Pin Q1-7
+Added Pin To Net: NetName=TSMS Pin=R12-2
+Added Pin To Net: NetName=GND Pin=R13-1
+Added Pin To Net: NetName=Barrier_out Pin=U?-1
+Added Pin To Net: NetName=Barrier_out Pin=U?-2
+Added Pin To Net: NetName=GND Pin=U?-3
+Added Pin To Net: NetName=GND Pin=U?-3
+Added Pin To Net: NetName=GND Pin=U?-3
+Added Pin To Net: NetName=GND Pin=U?-3
+Added Pin To Net: NetName=+5V Pin=U?-5
+Added Pin To Net: NetName=+5V Pin=U?-5
+Added Pin To Net: NetName=+5V Pin=U?-5
+Added Pin To Net: NetName=+5V Pin=U?-5
+Change Net Name : Old Net Name=0.95%TS_Accumalator New Net Name=95%_TS_Accumalator
+Added Pin To Net: NetName=AIR- Pin=D4-K
+Added Pin To Net: NetName=AIR- Pin=J3-3
+Added Pin To Net: NetName=AIR- Pin=Q3-2
+Added Net: Name=AIR-
+Added Pin To Net: NetName=AIR+ Pin=D1-K
+Added Pin To Net: NetName=AIR+ Pin=J3-6
+Added Pin To Net: NetName=AIR+ Pin=Q6-2
+Added Net: Name=AIR+
+Added Pin To Net: NetName=AIR+_en Pin=R25-1
+Added Net: Name=AIR+_en
+Added Pin To Net: NetName=Barrier_inv Pin=U?-1
+Added Pin To Net: NetName=Barrier_inv Pin=U?-4
+Added Net: Name=Barrier_inv
+Added Pin To Net: NetName=Charger Pin=J3-4
+Added Pin To Net: NetName=Charger Pin=U?-2
+Added Net: Name=Charger
+Added Pin To Net: NetName=NetD1_A Pin=D1-A
+Added Pin To Net: NetName=NetD1_A Pin=R3-2
+Added Net: Name=NetD1_A
+Added Pin To Net: NetName=NetD2_A Pin=D2-A
+Added Pin To Net: NetName=NetD2_A Pin=R4-2
+Added Net: Name=NetD2_A
+Added Pin To Net: NetName=NetD3_A Pin=D3-A
+Added Pin To Net: NetName=NetD3_A Pin=R6-2
+Added Net: Name=NetD3_A
+Added Pin To Net: NetName=NetD4_A Pin=D4-A
+Added Pin To Net: NetName=NetD4_A Pin=R5-2
+Added Net: Name=NetD4_A
+Added Pin To Net: NetName=TSMS_5V Pin=D6-1
+Added Pin To Net: NetName=TSMS_5V Pin=R12-1
+Added Pin To Net: NetName=TSMS_5V Pin=R13-2
+Added Pin To Net: NetName=TSMS_5V Pin=U?-2
+Added Pin To Net: NetName=TSMS_5V Pin=U?-2
+Added Net: Name=TSMS_5V
+Add Class Member: Failed to add class member : Component C? 100nF
+Add Class Member: Failed to add class member : Component C? 100nF
+Add Class Member: Failed to add class member : Component C? 100nF
+Add Class Member: Failed to add class member : Component C? 100nF
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component D6 1N4007 SMD
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component J3 S8B-XH-A-1(LF)(SN)
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component U? SN74AHC1G00DBVRE4
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component U? SN74AHC1G00DBVRE4
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component U? SN74AHC1G04DBVRE4
+Added Member To Class: ClassName=ASURT_Pre-Charge_v2_SCH Member=Component U? SN74AHC1G08DBVRE4
