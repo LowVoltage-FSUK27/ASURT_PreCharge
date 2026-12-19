@@ -234,7 +234,7 @@ ClassGenCCAutoRoomEnabled=0
 ClassGenNCAutoScope=None
 DItemRevisionGUID=
 GenerateClassCluster=0
-DocumentUniqueId=
+DocumentUniqueId=IXNJDOBS
 
 [Document12]
 DocumentPath=PCB_Libraries\BZT52C5V1\BZT52C5V1\SOD-123F.PcbLib
